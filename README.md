@@ -2,8 +2,7 @@
 
 **Course:** Data Structures and Algorithms
 **Instructor:** Dion Odessy A. Padua
-**Output:** Major Course Output 1 (MCO 1): Applied Data Structures Programming Project
-**Student:** _Your Full Name_ | _Section_
+**Output:** Major Course Output 1/2 (MCO 1 / MCO 2): Applied Data Structures Programming Project
 
 ---
 
